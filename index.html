@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airlock 2 - Keypad Interface</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="config.js"></script>
+</head>
+
+<body>
+    <div class="crt-container">
+        <div class="scanlines"></div>
+        <div class="screen">
+            <div class="layout-container">
+               
+                <aside class="left-panel">
+                    <div class="title">
+                        <h1>A</h1>
+                        <h1>I</h1>
+                        <h1>R</h1>
+                        <h1>L</h1>
+                        <h1>O</h1>
+                        <h1>C</h1>
+                        <h1>K</h1>
+                        <div class="airlock-number">2</div>
+                    </div>
+                </aside>
+
+                <main class="center-panel">
+                    <div class="display">
+                        <div class="display-content">
+                            <div class="code-input">
+                                <span class="digit">-</span>
+                                <span class="digit">-</span>
+                                <span class="digit">-</span>
+                                <span class="digit">-</span>
+                            </div>
+                            <div class="status-message">ENTER CODE</div>
+                        </div>
+                    </div>
+
+                    <div class="keypad">
+                        <button class="key" data-value="1">1</button>
+                        <button class="key" data-value="2">2</button>
+                        <button class="key" data-value="3">3</button>
+                        <button class="key" data-value="4">4</button>
+                        <button class="key" data-value="5">5</button>
+                        <button class="key" data-value="6">6</button>
+                        <button class="key" data-value="7">7</button>
+                        <button class="key" data-value="8">8</button>
+                        <button class="key" data-value="9">9</button>
+                        <button class="key clear" data-value="clear">CLR</button>
+                        <button class="key" data-value="0">0</button>
+                        <button class="key enter" data-value="enter">ENT</button>
+                    </div>
+                </main>
+
+                 <aside class="right-panel">
+                    <div class="company">
+                        <div class="logo">
+                            <div class="logo-icon">	▗▖▚▟▘▗▖▚▟▘▗</div>
+                            <div class="double-logo-text">
+                                <div class="logo-text">
+                                    <span class="company-name">KELLAND</span>
+                                    <span class="company-name">MINING</span>
+                                    <span class="company-name">COMPANY</span>
+                                </div>
+                                <div class="logo-text">
+                                    <span class="company-tagline">DEEP</span>
+                                    <span class="company-tagline">SPACE</span>
+                                    <span class="company-tagline">OPERATIONS</span>
+                                </div>
+                            </div>
+                            <div class="logo-icon">	▚▟▘▗▖▚▟▘▗▖▚</div>
+                        </div>
+                    </div>
+                </aside>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
